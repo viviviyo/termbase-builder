@@ -1,0 +1,8 @@
+{
+  "sources": [
+    {"id": "S1", "title": "多孔材料气体吸附导论（自编示例）", "type": "textbook-note",
+     "version": "demo-1", "read_scope": "全文", "sha256": null},
+    {"id": "S2", "title": "BET 比表面积测定方法（自编示例）", "type": "method-note",
+     "version": "demo-1", "read_scope": "全文", "sha256": null}
+  ]
+}

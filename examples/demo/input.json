@@ -1,0 +1,8 @@
+{
+  "task": "C02-build",
+  "domain": "多孔材料的气体吸附与孔结构表征",
+  "concept_topics": ["气体吸附", "比表面积", "孔容", "孔径", "吸附等温线", "回滞环"],
+  "target_count": 6,
+  "materials": ["sources.json", "source-cards/S1.md", "source-cards/S2.md"],
+  "note": "自编示例材料，用于演示术语表结构与证据关联，不是平台固定案例。"
+}

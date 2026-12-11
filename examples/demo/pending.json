@@ -1,0 +1,8 @@
+{
+  "pending": [
+    {"candidate": "微孔", "en_candidate": "micropore", "reason": "材料只给出上限（小于 2 nm），缺英文用法与下限边界证据",
+     "missing": ["英文原文用法", "与介孔的边界证据"], "evidence_ids": ["E7"]},
+    {"candidate": "孔结构表征", "en_candidate": null, "reason": "材料中只有中文表述，没有可核对的英文对应",
+     "missing": ["英文概念对应", "原文短引文"], "evidence_ids": []}
+  ]
+}

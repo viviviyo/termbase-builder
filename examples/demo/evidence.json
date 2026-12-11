@@ -1,0 +1,20 @@
+{
+  "evidence": [
+    {"id": "E1", "source_id": "S1", "quote": "气体吸附是指气体分子在固体表面与孔道内富集的过程",
+     "locator": "S1 第 1 段", "read_scope": "全文", "term_ids": ["T001"]},
+    {"id": "E2", "source_id": "S2", "quote": "BET 理论通过多层吸附模型估算固体的比表面积",
+     "locator": "S2 第 1 段", "read_scope": "全文", "term_ids": ["T002"]},
+    {"id": "E3", "source_id": "S1", "quote": "孔容是单位质量材料中孔隙的总体积",
+     "locator": "S1 第 2 段", "read_scope": "全文", "term_ids": ["T003"]},
+    {"id": "E4", "source_id": "S1", "quote": "孔径描述孔隙的尺寸",
+     "locator": "S1 第 2 段", "read_scope": "全文", "term_ids": ["T004"]},
+    {"id": "E5", "source_id": "S1", "quote": "吸附等温线是在恒定温度下，吸附量与相对压力之间的关系曲线",
+     "locator": "S1 第 3 段", "read_scope": "全文", "term_ids": ["T005"]},
+    {"id": "E6", "source_id": "S1", "quote": "介孔材料在吸附和脱附过程中可能出现回滞环",
+     "locator": "S1 第 3 段", "read_scope": "全文", "term_ids": ["T006"]},
+    {"id": "E7", "source_id": "S2", "quote": "微孔通常指小于 2 nm 的孔",
+     "locator": "S2 第 2 段", "read_scope": "全文", "term_ids": []},
+    {"id": "E8", "source_id": "S1", "quote": "气体吸附量通常以单位质量材料吸附的气体体积或物质的量表示",
+     "locator": "S1 第 1 段", "read_scope": "全文", "term_ids": ["T001"]}
+  ]
+}

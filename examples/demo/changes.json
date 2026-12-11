@@ -1,0 +1,12 @@
+{
+  "changes": [
+    {"action": "merge", "from": "吸附容量", "to": "T001", "before_status": "collected",
+     "after_status": "merged", "reason": "同一概念的不同词形，材料中均指单位质量材料的吸附量",
+     "evidence_ids": ["E8"]},
+    {"action": "revise", "id": "T002",
+     "before": "单位质量材料的表面积。",
+     "after": "单位质量材料的总表面积，常用 BET 方法测定。",
+     "reason": "补上 BET 方法限定，避免把等效表面积误当几何表面积",
+     "evidence_ids": ["E2"]}
+  ]
+}

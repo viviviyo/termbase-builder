@@ -1,0 +1,20 @@
+{
+  "task": "C02-build",
+  "inputs": ["input.json", "sources.json", "source-cards/S1.md", "source-cards/S2.md"],
+  "tools": ["python 3.12", "scripts/termbase.py validate"],
+  "steps": [
+    "读两份来源卡，记录实际阅读范围",
+    "按 6 个概念主题抽候选中英表达",
+    "逐条核对概念对应，写 evidence.json",
+    "合并同义词形，写 changes.json",
+    "结构校验 terms/pending/evidence"
+  ],
+  "status": "partial",
+  "incomplete": [
+    "回滞环只有 1 条中文证据，缺英文原文用法",
+    "微孔只有上限证据，缺与介孔的边界证据",
+    "孔结构表征无英文对应，未收录"
+  ],
+  "started_at": "2026-12-11T14:30:00+08:00",
+  "finished_at": "2026-12-11T14:45:00+08:00"
+}
